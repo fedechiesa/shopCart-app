@@ -1,44 +1,59 @@
-shopCart-app
-Proyecto de un carrito de compras desarrollado con React.
+# 🛒 ShopCart App React
 
-Descripción
-Este proyecto es una aplicación de carrito de compras construida utilizando React. Permite a los usuarios agregar productos al carrito, visualizar el total de la compra y realizar acciones básicas de gestión del carrito.
+Aplicación web desarrollada con **ReactJS** que simula un carrito de compras, permitiendo a los usuarios agregar, eliminar y visualizar productos.
 
-Tecnologías Utilizadas
-React: Biblioteca principal para la construcción de la interfaz de usuario.
+---
 
-Vite: Herramienta de desarrollo para una configuración rápida y eficiente.
+## 🧰 Tecnologías utilizadas
 
-JavaScript: Lenguaje de programación principal.
+- **ReactJS**
+- **Vite**
+- **JavaScript**
+- **HTML5**
+- **CSS3**
 
-HTML y CSS: Para la estructura y estilos básicos de la aplicación.
+---
 
-Estructura del Proyecto
+## 🛍️ Funcionalidades
 
-shopCart-app/
-├── public/
-│   └── favicon.ico
-├── src/
-│   └── [archivos de componentes y lógica de la aplicación]
-├── .eslintrc.cjs
-├── .gitignore
-├── index.html
-├── package.json
-├── package-lock.json
-├── vite.config.js
-└── README.md
-Instalación y Uso
-Clonar el repositorio:
+- ➕ Agregar productos al carrito  
+- ➖ Eliminar productos del carrito  
+- 🧾 Visualización del resumen de compra  
+- 📱 Interfaz intuitiva y responsiva
 
-git clone https://github.com/fedechiesa/shopCart-app.git
-cd shopCart-app
-Instalar las dependencias:
+---
 
-npm install
-Iniciar la aplicación:
+## 🛠️ Instalación y ejecución
 
-npm run dev
-La aplicación estará disponible en http://localhost:5173.
+1. **Clonar el repositorio:**
 
-Notas
-Este proyecto es una base para un sistema de carrito de compras. Se pueden agregar funcionalidades adicionales como autenticación de usuarios, integración con pasarelas de pago, y almacenamiento de datos en una base de datos.
+   ```bash
+   git clone https://github.com/fedechiesa/shopCart-app.git
+   ```
+
+2. **Navegar al directorio del proyecto:**
+
+   ```bash
+   cd shopCart-app
+   ```
+
+3. **Instalar las dependencias:**
+
+   ```bash
+   npm install
+   ```
+
+4. **Iniciar la aplicación:**
+
+   ```bash
+   npm run dev
+   ```
+
+5. **Abrir el navegador en** [http://localhost:5173](http://localhost:5173) **para ver la aplicación en funcionamiento.**
+
+---
+
+## 📝 Licencia
+
+Este proyecto se encuentra bajo la licencia MIT.
+
