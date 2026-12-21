@@ -1,3 +1,4 @@
+import PropTypes from "prop-types";
 import { useReducer } from "react";
 import { CartContext } from "./CartContext";
 
@@ -73,3 +74,5 @@ export const CartProvider = ({ children }) => {
     </CartContext.Provider>
   );
 };
+
+CartProvider.propTypes = { children: PropTypes.node.isRequired };

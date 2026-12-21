@@ -1,3 +1,4 @@
+import PropTypes from "prop-types";
 import { useEffect, useState } from "react";
 import { ProductContext } from "./ProductContext"
 import Swal from "sweetalert2";
@@ -31,3 +32,5 @@ export const ProductProvider = ({children}) => {
     </ProductContext.Provider>
   )
 }
+
+ProductProvider.propTypes = { children: PropTypes.node.isRequired };

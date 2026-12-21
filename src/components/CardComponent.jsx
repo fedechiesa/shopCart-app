@@ -19,14 +19,9 @@ export const CardComponent = ({ id, image, title, description, price, handlerAdd
         setAdded(false)
     }
 
-    const checkAdded = () => {
-        const boolean = shoppingList.some(product => product.id == id)
-        setAdded(boolean)
-    }
-
     useEffect(() => {
-        checkAdded()
-    }, [])
+        setAdded(shoppingList.some(product => product.id == id))
+    }, [shoppingList, id])
 
 
     return (
@@ -69,4 +64,6 @@ CardComponent.propTypes = {
     title: PropTypes.string.isRequired,
     description: PropTypes.string.isRequired,
     price: PropTypes.number.isRequired,
+    handlerAdd: PropTypes.func.isRequired,
+    handlerRemove: PropTypes.func.isRequired,
   };
